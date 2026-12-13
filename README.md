@@ -18,3 +18,6 @@ A complete single-file roguelike deckbuilder. Open `index.html` in any browser �
 - `main.ts` — TypeScript game-logic entry (card pool, enemies, pure combat helpers, run state); mirrors the logic embedded in the playable build and can be imported/unit-tested outside the browser.
 - `index.html` — playable single-file build, zero dependencies.
 - `LICENSE` — MIT.
+[![make.fun · best-roguelike-deckbuilder-game-20261212-1600](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
+[![rank](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/baolong-tang89/emberfall-deckbuilder/rank.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
+[![reward](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/baolong-tang89/emberfall-deckbuilder/reward.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
